@@ -1,8 +1,8 @@
 # Pulau Karang — Survive the Reef Isle
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-green)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-game-orange)](https://make.fun)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/oreo-sol/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/oreo-sol/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 Referral code: `xs5f8xt5`
 
@@ -69,3 +69,7 @@ would put them — and freezes it for the shot.
 
 All art is drawn in code and all sound is synthesized in code — the game
 loads nothing over the network.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=xs5f8xt5&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
